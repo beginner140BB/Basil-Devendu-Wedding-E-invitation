@@ -82,9 +82,14 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   color: #77796e;
   margin-top: 30px;
 }
+/* COUPLE CARTOON IMAGE */
 
-<img
-  src="images/basil-devendu-cartoon.png"
-  alt="Basil and Devendu wedding illustration"
-  class="couple-cartoon"
->
+.couple-cartoon {
+  width: 90%;
+  max-width: 550px;
+  height: auto;
+  display: block;
+  margin: 30px auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
