@@ -9,16 +9,33 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
 @media(max-width:650px){.section-pad{padding:78px 22px}.hero{min-height:92svh}.hero:before{width:85vw;height:85vw}.hero:after{width:95vw;height:95vw}.countdown{gap:10px}.countdown div{min-width:48px}.countdown i{height:27px}.gallery-section{grid-template-columns:1fr}.gallery-copy{padding:75px 28px 45px}.gallery-art{min-height:330px}.detail-card{padding:36px 20px}.music-control{top:12px;right:12px}footer{font-size:7px;letter-spacing:.1em}}
 /* Wedding invitation opening screen */
 
+
+/* OPENING SCREEN */
+
 .welcome-screen {
   position: fixed;
   inset: 0;
-  z-index: 100;
-  display: grid;
-  place-items: center;
-  text-align: center;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
   padding: 25px;
-  background: linear-gradient(135deg, #e9e4d8, #f7f3ec, #e8e9df);
-  transition: opacity 1s ease, visibility 1s ease;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #e9e4d8,
+    #f7f3ec,
+    #e8e9df
+  );
+
+  transition: opacity 1s ease,
+              visibility 1s ease;
 }
 
 .welcome-screen.closed {
@@ -28,14 +45,8 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
 }
 
 .welcome-content {
-  max-width: 500px;
   width: 100%;
-}
-
-.welcome-flower {
-  font-size: 45px;
-  color: #b49a6a;
-  margin: 25px 0;
+  max-width: 500px;
 }
 
 .welcome-content h1 {
@@ -49,9 +60,10 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   font-style: italic;
 }
 
-.welcome-content > p:not(.eyebrow) {
-  font: 400 18px var(--serif);
-  color: #77796e;
+.welcome-flower {
+  font-size: 45px;
+  color: #b49a6a;
+  margin: 25px 0;
 }
 
 .open-button {
@@ -65,12 +77,9 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   cursor: pointer;
 }
 
-.open-button span {
-  margin-left: 12px;
-  color: #b49a6a;
+.welcome-note {
+  font: 400 14px var(--serif);
+  color: #77796e;
+  margin-top: 30px;
 }
 
-.welcome-note {
-  font-size: 12px !important;
-  margin-top: 35px;
-}
