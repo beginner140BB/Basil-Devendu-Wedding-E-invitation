@@ -93,3 +93,19 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   border-radius: 12px;
   box-shadow: 0 8px 25px rgba(0,0,0,0.08);
 }
+
+.couple-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: var(--paper);
+}
+
+.couple-section h2 {
+  font: 400 42px var(--serif);
+  color: var(--ink);
+}
+
+.couple-caption {
+  font: 400 17px var(--serif);
+  color: var(--muted);
+}
