@@ -7,3 +7,70 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
 .gallery-section{display:grid;grid-template-columns:1fr 1fr;min-height:490px;background:#e6e8de}.gallery-copy{padding:90px 10%;display:flex;flex-direction:column;justify-content:center}.gallery-copy h2{font-size:clamp(40px,5vw,58px)}.gallery-copy p:last-child{font:400 15px var(--serif);color:var(--muted)}.gallery-art{position:relative;overflow:hidden;min-height:420px;background:linear-gradient(145deg,#d9dfd2,#eff0e8)}.sun{position:absolute;width:190px;height:190px;border-radius:50%;background:#d8c7a3;opacity:.6;top:16%;left:40%}.stem{position:absolute;width:2px;height:75%;background:#7d8a70;left:52%;top:19%;transform:rotate(13deg);transform-origin:top}.leaf{position:absolute;width:100px;height:42px;background:#82927b;border-radius:100% 0 100% 0;opacity:.8}.leaf-one{top:33%;left:24%;transform:rotate(25deg)}.leaf-two{top:49%;left:52%;transform:rotate(205deg)}.leaf-three{top:64%;left:28%;transform:rotate(15deg);background:#a4ad94}.gallery-caption{position:absolute;bottom:28px;right:30px;font-size:8px;letter-spacing:.23em;color:#596b58}
 .closing{background:var(--paper)}.closing-ornament{font-size:26px;color:var(--gold);margin-bottom:22px}.closing h2{margin-bottom:30px}.closing-names{font:400 20px var(--serif);color:var(--green)}.closing-date{font-size:9px;letter-spacing:.17em;color:var(--muted);margin:20px 0 30px}.closing-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.rsvp-note{font:italic 13px var(--serif);color:var(--muted);margin:28px auto 0;max-width:450px}footer{padding:20px 24px;display:flex;justify-content:space-between;gap:12px;background:#e9e5dc;color:#858779;font-size:8px;letter-spacing:.17em}
 @media(max-width:650px){.section-pad{padding:78px 22px}.hero{min-height:92svh}.hero:before{width:85vw;height:85vw}.hero:after{width:95vw;height:95vw}.countdown{gap:10px}.countdown div{min-width:48px}.countdown i{height:27px}.gallery-section{grid-template-columns:1fr}.gallery-copy{padding:75px 28px 45px}.gallery-art{min-height:330px}.detail-card{padding:36px 20px}.music-control{top:12px;right:12px}footer{font-size:7px;letter-spacing:.1em}}
+/* Wedding invitation opening screen */
+
+.welcome-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #e9e4d8, #f7f3ec, #e8e9df);
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.welcome-screen.closed {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.welcome-content {
+  max-width: 500px;
+  width: 100%;
+}
+
+.welcome-flower {
+  font-size: 45px;
+  color: #b49a6a;
+  margin: 25px 0;
+}
+
+.welcome-content h1 {
+  font: 400 clamp(48px, 12vw, 75px)/1 var(--serif);
+  color: #394337;
+  margin: 20px 0;
+}
+
+.welcome-content h1 span {
+  color: #b49a6a;
+  font-style: italic;
+}
+
+.welcome-content > p:not(.eyebrow) {
+  font: 400 18px var(--serif);
+  color: #77796e;
+}
+
+.open-button {
+  margin-top: 35px;
+  padding: 16px 28px;
+  border: 1px solid #b49a6a;
+  background: transparent;
+  color: #596b58;
+  letter-spacing: .15em;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.open-button span {
+  margin-left: 12px;
+  color: #b49a6a;
+}
+
+.welcome-note {
+  font-size: 12px !important;
+  margin-top: 35px;
+}
