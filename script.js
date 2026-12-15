@@ -28,6 +28,26 @@ updateCountdown();
 setInterval(updateCountdown, 1000);
 
 const music = document.getElementById("weddingMusic");
+
+const openInvitation = document.getElementById("openInvitation");
+const welcomeScreen = document.getElementById("welcomeScreen");
+
+openInvitation.addEventListener("click", async () => {
+
+  welcomeScreen.classList.add("closed");
+
+  try {
+    await music.play();
+
+    musicLabel.textContent = "Pause music";
+    musicToggle.setAttribute("aria-pressed", "true");
+
+  } catch (error) {
+    musicLabel.textContent = "Play music";
+  }
+
+});
+
 const musicToggle = document.getElementById("musicToggle");
 const musicLabel = document.getElementById("musicLabel");
 musicToggle.addEventListener("click", async () => {
