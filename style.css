@@ -151,3 +151,72 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   color: var(--ink);
   margin-bottom: 6px;
 }
+
+
+/* COUPLE AND FAMILY DETAILS */
+
+.couple-family-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  max-width: 650px;
+  margin: 45px auto 35px;
+  flex-wrap: wrap;
+}
+
+.family-block {
+  text-align: center;
+  min-width: 200px;
+}
+
+.family-role {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.family-block h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 5px 0 8px;
+}
+
+.family-parents {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.family-divider {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px;
+  color: var(--gold);
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+  .couple-family-details {
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 35px;
+  }
+
+  .family-block h3 {
+    font-size: 30px;
+  }
+
+  .family-divider {
+    font-size: 20px;
+  }
+}
+
