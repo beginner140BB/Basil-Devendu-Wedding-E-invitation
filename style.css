@@ -109,3 +109,45 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   font: 400 17px var(--serif);
   color: var(--muted);
 }
+/* COUPLE NAMES - MORE PROMINENT */
+.hero-content h1,
+.welcome-content h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+}
+
+/* EVENT TIMING */
+.event-timing {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+
+/* PARENTS DETAILS */
+.parents-details {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 28px auto;
+  max-width: 600px;
+}
+
+.parent-block {
+  text-align: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.parent-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
