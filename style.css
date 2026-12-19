@@ -159,15 +159,15 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 35px;
-  max-width: 650px;
-  margin: 45px auto 35px;
+  gap: 14px;
+  max-width: 520px;
+  margin: 30px auto 25px;
   flex-wrap: wrap;
 }
 
 .family-block {
   text-align: center;
-  min-width: 200px;
+  min-width: 190px;
 }
 
 .family-role {
@@ -176,15 +176,16 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   font-weight: 500;
   letter-spacing: 3px;
   color: var(--muted);
-  margin-bottom: 10px;
+  margin: 0 0 6px;
 }
 
 .family-block h3 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 600;
   color: var(--ink);
-  margin: 5px 0 8px;
+  margin: 0 0 5px;
+  line-height: 1.15;
 }
 
 .family-parents {
@@ -193,13 +194,16 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
   font-weight: 400;
   letter-spacing: 0.3px;
   color: var(--muted);
-  line-height: 1.7;
+  line-height: 1.4;
+  margin: 0;
 }
 
 .family-divider {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 25px;
+  font-size: 22px;
   color: var(--gold);
+  line-height: 1;
+  margin: 0;
 }
 
 /* MOBILE LAYOUT */
@@ -207,16 +211,23 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--in
 @media (max-width: 600px) {
   .couple-family-details {
     flex-direction: column;
-    gap: 22px;
-    margin-top: 35px;
+    gap: 8px;
+    margin: 25px auto 20px;
+  }
+
+  .family-block {
+    min-width: 0;
   }
 
   .family-block h3 {
-    font-size: 30px;
+    font-size: 29px;
   }
 
   .family-divider {
-    font-size: 20px;
+    font-size: 17px;
   }
 }
+
+
+
 
